@@ -1,5 +1,12 @@
 # Volume Booster: all versions
 
+## ⬇ NEW: [LoudBoost800.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk)
+
+**Loud Boost 800** is a separate new app (red icon). It installs next to Volume Booster, nothing to uninstall.
+100–800% with a 3-band engine (bass, voice, treble boosted separately). Turn Volume Booster off while using it.
+
+## Volume Booster versions
+
 Tap a link to download that version's .apk. Before installing an **older** version over a newer one,
 uninstall Volume Booster first (Android says "App not installed" otherwise).
 
