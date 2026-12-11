@@ -1,9 +1,17 @@
 # Volume Booster: all versions
 
-## ⬇ NEW: [LoudBoost800.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk)
+## ⬇ NEW: [LoudBoost800.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk) (version 1.0.50)
 
-**Loud Boost 800** is a separate new app (red icon). It installs next to Volume Booster, nothing to uninstall.
+**Loud Boost 800** is a separate app (red icon). It installs next to Volume Booster.
 100–800% with a 3-band engine (bass, voice, treble boosted separately). Turn Volume Booster off while using it.
+
+**1.0.50 fixes the boost doing nothing.** Versions 1.0.44 and 1.0.46 put the boost in a setting Android
+never applies to the sound, so the number moved but the sound stayed the same. Measured on Android 10
+and 14 now: a quiet sound gets +5.5 dB at 200%, +11 dB at 400%, +14.5 dB at 600%, +17 dB at 800%
+(+18 dB with Full bass). The screen now says whether the phone really applied the boost.
+
+**If you have an older Loud Boost 800: uninstall it first** (long-press the icon › Uninstall), then
+install this one. Android says "App not installed" otherwise.
 
 ## Volume Booster versions
 
