@@ -40,17 +40,3 @@ Prices: forever ₹499, 1 year ₹299, 30 days ₹49. One payment by UPI in the 
 | `app.json` | Current prices, payment details and ad codes. The app reads this file by itself |
 | `store-files/` | The files for the app stores: app bundle, APKs, icon, banners, screenshots, demo video |
 | `shop-server/` | The small program for automatic payments (Razorpay on Cloudflare). No passwords inside |
-| `LoudBoost800-old-1.0.50.apk` | The version before: no ads, no internet permission, no Premium |
-
-## Older app: Volume Booster
-
-Before installing an **older** version over a newer one, uninstall Volume Booster first (Android says "App not installed" otherwise).
-
-| Version | What it does | Download |
-|---|---|---|
-| 1.0.14 | Up to **200%**. First version, no battery-saver protection | [VolumeBooster-200.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/VolumeBooster-200.apk) |
-| 1.0.32 | Up to **400%**, keeps running through battery saver | [VolumeBooster-400.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/VolumeBooster-400.apk) |
-| 1.0.42 | Up to **800%** on the whole sound (bass can get flat) | [VolumeBooster-800.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/VolumeBooster-800.apk) |
-| 1.0.43 | **400%** sound up to step 25, then extra on voices up to **800%** | [VolumeBooster-800-voice.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/VolumeBooster-800-voice.apk) |
-
-[VolumeBooster.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/VolumeBooster.apk) is the same file as VolumeBooster-400.apk. Android 8 or newer, no internet permission.
