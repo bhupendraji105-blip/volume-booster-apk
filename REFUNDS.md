@@ -21,7 +21,7 @@ Then <a href="CONTACT.md">write to us</a> with the payment number. We answer wit
 <ul>
 <li><b>Google Play version:</b> Premium opens within a few seconds after the payment; in rare cases, when the bank is slow, within a few hours.</li>
 <li><b>PhonePe Appstore version and the version from our own page:</b> after paying, tap “Open Premium in the app”, and Premium opens. Your licence key also
-comes by e-mail: if Premium isn't open, tap Restore purchase on the Premium page and paste the key. No e-mail, not even in the spam folder?
+comes by e-mail. If Premium isn't open, or on a new phone: tap “Already paid? Sign in” on the Premium page, choose the account you paid with, and paste the key. No e-mail, not even in the spam folder?
 <a href="CONTACT.md">Write to us</a>, and you get the key or your money back.</li>
 </ul>
 

@@ -7,7 +7,7 @@ Android 7 or newer, English and Hindi. Free with ads; Premium has none.
 
 Doesn't start? Some internet providers block one of GitHub's servers. Take the [second download](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk).
 
-Version 2.0.24, 2.7 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
+Version 2.0.27, 2.9 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
 
 What happens when you tap the link:
 
@@ -30,6 +30,7 @@ everything you do with this app, as far as the law allows.
 Free: boost up to 400%, full bass, equalizer, six ready-made sounds, notification, widget, sleep timer; with ads.
 Premium: **pay once, no ads**. Also boost up to 800%, all 24 sounds and your own, 3D surround, own settings for each device, six colours.
 Prices: forever ₹499 in India, US$9.99 elsewhere; 1 year ₹299 in India, US$5.99 elsewhere. One payment by UPI or card on the page of Dodo Payments, tax included, nothing renews by itself.
+Premium belongs to the account you choose when you buy: sign in with the same one on your next phone.
 **Buying opens as soon as our payment company has checked everything**, inside the app. You can try all of it first: one video ad opens Premium until you close the app. As a policy, we will not be able to [give you money back](REFUNDS.md), unless the law requires it.
 
 ## What else is in here

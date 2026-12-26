@@ -46,7 +46,7 @@ CLEAN SOUND
 Bass, voices and treble are boosted apart, so deep sounds don't push the voices down. A limiter holds back the loudest parts. Quiet sounds grow the most; songs that are already loud grow less.
 
 PRIVATE
-No account. No access to microphone, contacts, files or location. The app can't record anything. The free version shows ads from Google, which use the advertising ID of your phone; you can delete that ID in your phone's settings.
+The free version needs no account. No access to microphone, contacts, files or location. The app can't record anything. The free version shows ads from Google, which use the advertising ID of your phone; you can delete that ID in your phone's settings.
 
 GOOD TO KNOW
 • The percentage is the strength of the boost for quiet sounds: 200% is up to 6 dB, 400% up to 12 dB, 800% up to 18 dB.
