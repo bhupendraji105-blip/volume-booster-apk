@@ -7,7 +7,7 @@ Android 7 or newer, English and Hindi. Free with ads; Premium has none.
 
 Doesn't start? Some internet providers block one of GitHub's servers. Take the [second download](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk).
 
-Version 2.0.11, 2.7 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
+Version 2.0.12, 2.7 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
 
 What happens when you tap the link:
 

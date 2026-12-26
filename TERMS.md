@@ -1,5 +1,5 @@
 <h1>Terms of use</h1>
-<p>For the Android app <b>Loud Boost 800</b>, made by the maker of Loud Boost 800 ("we"). Last changed: 26 December 2026. By using the app you accept these terms.</p>
+<p>For the Android app <b>Loud Boost 800</b>, made by an independent developer in India ("we"). Last changed: 26 December 2026. By using the app you accept these terms. They are the same in every country.</p>
 
 <blockquote><p><b>Loud sound can damage your hearing for good.</b> Use the lowest level that is comfortable, take breaks, and
 don't sleep with loud earbuds. Turn the boost down before you put earbuds in. If your ears ring, stop.</p></blockquote>
@@ -10,6 +10,7 @@ don't sleep with loud earbuds. Turn the boost down before you put earbuds in. If
 <li>मुफ़्त वर्शन में विज्ञापन आते हैं। एक वीडियो विज्ञापन पूरा देखने पर 3 घंटे प्रीमियम खुलता है।</li>
 <li>Google Play के मासिक और सालाना प्लान रद्द करने तक अपने आप बढ़ते हैं। बाकी हर प्लान एक बार का भुगतान है।</li>
 <li>हमारे पेज या PhonePe Appstore से ख़रीदा हो तो 7 दिन के अंदर पूरे पैसे वापस माँग सकते हैं।</li>
+<li>ऐप 18 साल या उससे बड़े लोगों के लिए है। ये नियम हर देश में एक जैसे हैं, और आपके देश का क़ानून ग्राहक को जो अधिकार देता है, वे बने रहते हैं।</li>
 <li>नीचे का अंग्रेज़ी पाठ मान्य है।</li>
 </ul>
 </blockquote>
@@ -20,13 +21,14 @@ the boost: 200% means up to 6 dB, 400% up to 12 dB and 800% up to 18 dB for quie
 because a limiter protects them from crackling. How loud it gets depends on your phone, your earbuds or speaker, and the recording.</p>
 <p>Some phones block sound effects, and some sounds (such as phone calls) can't be boosted by any app. The app shows
 whether your phone applied the boost. You can test this for free before you buy anything.</p>
+<p>Names of other apps and makers, such as Instagram or JBL, belong to their owners. They didn't make this app and have nothing to do with it.</p>
 
 <h2>2. Your responsibility</h2>
 <p>You choose the level. High levels over a long time can wear out small speakers. Don't use the app where you need to
 hear your surroundings, such as in traffic.</p>
 
 <h2>3. Using the app</h2>
-<p>You may use the app on your own devices. You may not sell it, change it, publish it under your name, or get around its
+<p>The app is for adults (18 or older). You may use it on your own devices. You may not sell it, change it, publish it under your name, or get around its
 payment or protection, unless the law allows you to.</p>
 
 <h2>4. Free version and ads</h2>
@@ -43,6 +45,7 @@ renews by itself. After paying you send us the UPI reference number from the app
 on your phone, usually on the same day and at the latest after 2 working days. Until your code comes, Premium is already open for up to 2 days.</li>
 <li>30 days and 1 year count from the day we send the code. "Forever" has no end date. Keep our message and the UPI reference number: with them, one
 purchase works on up to 3 phones, for example after you change your phone.</li>
+<li>UPI works with Indian bank accounts, so this version is made for India. In other countries, take the version from Google Play as soon as it is there.</li>
 <li>"Forever" means for as long as this app exists. If we stop the app, what you bought keeps working on the version you have.</li>
 <li>Prices are shown before you pay and include taxes where they apply. New prices don't change what you already bought.</li>
 </ul>
@@ -51,13 +54,26 @@ purchase works on up to 3 phones, for example after you change your phone.</li>
 <h2>6. No promises beyond the law</h2>
 <p>The app is offered as it is. We work to keep it running on all phones, but can't promise that it works on every phone, with every app,
 at all times. As far as the law allows, we are not liable for damage to hearing, speakers or devices, or for lost data or
-profit, and in any case for no more than you paid us in the last 12 months. Rights that the law gives you as a consumer stay untouched.</p>
+profit, and in any case for no more than you paid us in the last 12 months.</p>
+<p>These limits don't count where the law of your country forbids them: for example for harm that we cause on purpose or by gross
+negligence, or for injuries that are our fault.</p>
 
-<h2>7. Changes and law</h2>
-<p>We may change these terms; the new version appears on our page and in the app with a new date. The law of India applies. If a rule here is not
-valid, the others stay valid.</p>
+<h2>7. Your country, your rights</h2>
+<p>The law of India applies to these terms. <b>But as a consumer you keep every right that the law of the country where you live gives
+you, whatever is written here</b>, and you can also go to a court there. For example:</p>
+<ul>
+<li><b>India:</b> you can also call the National Consumer Helpline, 1915.</li>
+<li><b>European Economic Area and United Kingdom:</b> your legal rights if something you bought doesn't work as described, and the time the law gives
+you to change your mind after buying online.</li>
+<li><b>Australia and New Zealand:</b> the guarantees of the consumer law can't be excluded, and we don't exclude them.</li>
+<li><b>USA:</b> some states don't allow limits like those in part 6. They don't count for you there.</li>
+</ul>
 
-<h2>8. Contact</h2>
+<h2>8. Changes</h2>
+<p>We may change these terms; the new version appears on our page and in the app with a new date. A change never takes away what you already
+bought. If you don't agree with it, you can stop using the app. If a rule here is not valid, the others stay valid.</p>
+
+<h2>9. Contact</h2>
 <p><a href="CONTACT.md">Write to us</a>.</p>
 
 ---

@@ -42,7 +42,8 @@ UPI reference number from the app. Your code for the whole plan comes as our ans
 <li>Google Play plans: Play Store &rarr; profile picture &rarr; Payments &amp; subscriptions &rarr; Subscriptions &rarr; Loud Boost 800 &rarr; Cancel. Premium stays until the paid time is over.</li>
 <li>PhonePe Appstore version and the version from our own page: plans don't renew, so there is nothing to cancel.</li>
 </ul>
-<p>Rights that the law gives you as a consumer stay untouched.</p>
+<h2 id="countries">In every country</h2>
+<p>If the law of the country where you live gives you more time or more rights than this page, the law counts. We don't take any of it away.</p>
 
 ---
 

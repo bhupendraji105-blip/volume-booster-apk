@@ -10,7 +10,7 @@
 </ul>
 <p>Quick answers to the most common questions are in the app: More, Help.</p>
 <h2>Complaints</h2>
-<p>We confirm a complaint within 48 hours and solve it within one month. Responsible for complaints: the maker of Loud Boost 800.</p>
+<p>We confirm a complaint within 48 hours and solve it within one month. Responsible for complaints: the owner of the app, an independent developer in India.</p>
 
 ---
 
