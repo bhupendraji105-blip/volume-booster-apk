@@ -1,0 +1,3 @@
+RAZORPAY_KEY_ID="" # Razorpay dashboard > Account & Settings > API keys, starts with rzp_
+RAZORPAY_KEY_SECRET="" # shown once, next to the key ID
+LICENCE_KEY="" # the long text from your private file "shop licence key"

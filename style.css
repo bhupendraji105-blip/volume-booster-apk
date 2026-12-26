@@ -1,0 +1,51 @@
+:root{--bg:#0f1015;--card:#1a1c24;--raised:#262934;--text:#f3f4f8;--dim:#b3b8c6;--line:#2c303c;--from:#ffb02e;--to:#ff3d57;--ink:#1a0e08;--good:#4ade80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif}
+a{color:var(--from);overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--from);outline-offset:3px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:68px;flex-wrap:wrap}
+header .name{display:flex;align-items:center;gap:12px;font-weight:650;font-size:1.1rem;color:var(--text);text-decoration:none;margin-right:auto}
+header .name img{width:38px;height:38px;border-radius:10px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--dim);text-decoration:none;padding:9px 11px;border-radius:10px;font-size:.96rem}
+nav a:hover,nav a[aria-current]{color:var(--text);background:var(--card)}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(1.45rem,3.6vw,2rem);line-height:1.2;letter-spacing:-.01em;margin:0 0 .6em;text-wrap:balance}
+h3{font-size:1.1rem;margin:0 0 .3em}
+p{margin:0 0 1em}.lead{font-size:1.18rem;color:var(--dim);max-width:34em}
+.dim{color:var(--dim)}.small{font-size:.92rem}
+section{padding:44px 0}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding:52px 0 36px}
+.shot{border-radius:30px;border:8px solid #2b2e3a;background:#000;overflow:hidden;box-shadow:0 30px 80px rgba(255,90,60,.16);max-width:300px;margin:0 auto}
+.go{display:inline-block;background:linear-gradient(120deg,var(--from),var(--to));color:var(--ink);font-weight:680;text-decoration:none;padding:15px 26px;border-radius:30px;margin:6px 10px 6px 0}
+.go.second{background:var(--raised);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px}
+.card{background:var(--card);border-radius:22px;padding:22px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.scroll{overflow-x:auto;background:var(--card);border-radius:22px;padding:8px 20px}
+table{border-collapse:collapse;width:100%;min-width:460px}
+th,td{text-align:left;padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td,tbody tr:last-child th{border-bottom:0}
+th{font-weight:620}td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:10px;border-radius:6px;background:linear-gradient(90deg,var(--from),var(--to));min-width:3px}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.price{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:.1em 0}
+.best{background:linear-gradient(135deg,rgba(255,176,46,.17),rgba(255,61,87,.17));outline:2px solid var(--from)}
+details{background:var(--card);border-radius:18px;margin:0 0 10px}
+summary{cursor:pointer;padding:17px 20px;font-weight:600;list-style-position:inside}
+details>div{padding:0 20px 18px;color:var(--dim)}
+.text{max-width:46rem;padding:44px 0}
+.text h1{font-size:clamp(1.9rem,5vw,2.6rem)}.text h2{font-size:1.32rem;margin:1.9em 0 .5em}
+.text li{margin:.35em 0}.text ul{padding-left:1.25em}
+.note{background:var(--card);border-left:4px solid var(--from);border-radius:0 16px 16px 0;padding:16px 20px;margin:0 0 1.4em}
+.note p:last-child,.note ul:last-child{margin:0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 46px;color:var(--dim);font-size:.94rem}
+footer a{color:var(--dim);margin-right:16px;display:inline-block;padding:6px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding-top:34px}section{padding:32px 0}
+header .wrap{padding-top:12px;padding-bottom:8px;row-gap:4px}nav{flex-wrap:nowrap;margin-left:-8px}nav a{padding:9px 8px;font-size:.93rem}
+.scroll{padding:6px 16px}table{min-width:0;font-size:.94rem}th,td{padding:11px 10px 11px 0}td:last-child,th:last-child{padding-right:0}td.num{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

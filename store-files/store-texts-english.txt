@@ -1,0 +1,170 @@
+===== App name =====
+
+Loud Boost 800: Volume Booster
+
+
+===== Short description =====
+
+Make your other apps louder on earbuds, headphones and speakers. With equalizer.
+
+
+===== Full description =====
+
+Quiet videos, soft voices, weak earbuds? Loud Boost 800 turns up the sound of your other apps and shows whether your phone really applied it.
+
+HOW IT WORKS
+1. Tap the power button.
+2. Turn the dial until it is loud enough.
+3. Go back to your video, song or game. The boost stays on.
+
+FREE
+• Boost up to 400%
+• Full bass switch
+• Equalizer with ten sliders and six ready-made sounds
+• "Hear the difference": a short beat without and with the boost
+• Controls in the notification, a home-screen widget and a quick-settings switch
+• All volumes in one place: music, ringtone, alarm and calls
+• Sleep timer
+• Dark and light, English and Hindi
+
+PREMIUM
+• Boost up to 800%, and Max power
+• All 24 ready-made sounds, such as Bollywood, Party, Movie, Podcast and Night, and saving your own
+• 3D surround, if your phone has this effect
+• Own level and sound for each pair of earbuds, each speaker and the car, switched by itself
+• Six colours
+• No ads after buying
+Try it first: one video ad opens all of this for 3 hours.
+
+FOR EVERY KIND OF SPEAKER
+Phone speaker, wired earphones and headphones, USB-C headsets, Bluetooth earbuds and neckbands, small and big Bluetooth speakers, car audio and TV. Each kind gets a fitting hint, because a big party speaker needs far less boost than a phone speaker.
+
+KEEPS RUNNING
+Many phones stop apps to save battery. The app shows the right setting for your phone brand, comes back if the phone stopped it, and starts again after a restart. Your phone's own sound effects do the work, so the app itself needs very little battery.
+
+CLEAN SOUND
+Bass, voices and treble are boosted apart, so deep sounds don't push the voices down. A limiter holds back the loudest parts. Quiet sounds grow the most; songs that are already loud grow less.
+
+PRIVATE
+No account. No access to microphone, contacts, files or location. The app can't record anything. The free version shows ads from Google, which use the advertising ID of your phone; you can delete that ID in your phone's settings.
+
+GOOD TO KNOW
+• The percentage is the strength of the boost for quiet sounds: 200% is up to 6 dB, 400% up to 12 dB, 800% up to 18 dB.
+• Some sounds can't be boosted by any app, for example phone calls. A few phones block sound effects; the app then tells you.
+• Use only one booster or equalizer app at a time.
+• Loud sound over a long time can damage your hearing and small speakers. Start low and take breaks.
+
+Questions or ideas? In the app: More, Contact us.
+
+
+===== What's new =====
+
+First version:
+• Boost up to 800% for your other apps
+• Equalizer with ten sliders, 24 ready-made sounds
+• Own level for each pair of earbuds and each speaker
+• Widget, quick-settings switch, sleep timer
+• English and Hindi
+
+
+===== Search words, if a store asks for them =====
+
+volume booster, sound booster, louder, speaker booster, bass booster, equalizer, earbuds, headphones, bluetooth speaker, audio
+
+
+===== Premium forever: name =====
+
+Premium forever
+
+
+===== Premium forever: description =====
+
+Pay once: up to 800%, all sounds, own settings for each device, no ads
+
+
+===== Subscription: name =====
+
+Loud Boost Premium
+
+
+===== Subscription: description =====
+
+Up to 800%, all sounds, own settings for each device, no ads
+
+
+===== Subscription: benefits =====
+
+Boost up to 800%
+All 24 sounds and your own
+Own settings for each device
+No ads
+
+
+===== Description of the banner (alt text) =====
+
+Loud Boost 800, louder apps on earbuds, headphones and speakers. Sound bars grow from left to right.
+
+
+===== Description of phone picture 1 (alt text) =====
+
+Main screen: the dial is at 400%, the boost is on and confirmed by the phone, and sound plays on My Earbuds.
+
+
+===== Description of phone picture 2 (alt text) =====
+
+Devices page: earbuds, party speaker, kitchen speaker and car, each with its own boost level.
+
+
+===== Description of phone picture 3 (alt text) =====
+
+Sound page: equalizer with ten sliders and ready-made sounds. Bollywood is chosen.
+
+
+===== Description of phone picture 4 (alt text) =====
+
+The test that lets you hear the difference is running, now with 400% boost.
+
+
+===== Description of phone picture 5 (alt text) =====
+
+Page “Keep it running”: two phone settings against battery savers. One is done, the other has a button.
+
+
+===== Description of phone picture 6 (alt text) =====
+
+Notification with buttons for minus 50%, plus 50% and turn off, and the Loud Boost switch in quick settings.
+
+
+===== Description of phone picture 7 (alt text) =====
+
+Main screen: the dial is at 800%, extremely loud. My Earbuds has its own sound settings.
+
+
+===== Description of phone picture 8 (alt text) =====
+
+Settings in light mode: sleep timer, look, six colours, English and Hindi.
+
+
+===== Description of tablet picture 1 (alt text) =====
+
+Main screen: the dial is at 400%, the boost is on and confirmed by the phone, and sound plays on My Earbuds.
+
+
+===== Description of tablet picture 2 (alt text) =====
+
+Sound page: equalizer with ten sliders and ready-made sounds. Bollywood is chosen.
+
+
+===== Description of tablet picture 3 (alt text) =====
+
+Devices page: earbuds, party speaker, kitchen speaker and car, each with its own boost level.
+
+
+===== Description of tablet picture 4 (alt text) =====
+
+Main screen: the dial is at 800%, extremely loud. My Earbuds has its own sound settings.
+
+
+===== Developer page: text about you =====
+
+Simple apps that make your phone sound better: louder on earbuds, headphones, speakers and in the car.

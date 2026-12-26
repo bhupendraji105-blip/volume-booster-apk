@@ -5,7 +5,7 @@ Android 7 or newer, English and Hindi. Free with ads; Premium has none.
 
 ## [⬇ Download LoudBoost800.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk)
 
-Version 2.0.9, 2.6 MB.
+Version 2.0.9, 2.6 MB. Website with help, prices and privacy policy: https://bhupendraji105-blip.github.io/volume-booster-apk/
 
 1. Tap the link, then open the downloaded file. Android may ask once to allow installs from your browser: say yes.
 2. **You have an older Loud Boost 800 (1.0.x)? Uninstall it first.** The new app has its own signature and installs
@@ -15,7 +15,14 @@ Version 2.0.9, 2.6 MB.
 Measured, not promised, on Android 10, 14, 16 and 17: a quiet sound gets louder by 5.5 dB at 200%, 11.1 dB at 400%, 14.5 dB at 600% and 16.9 dB at 800%.
 Every 6 dB doubles the strength of the sound. Loud sound over a long time damages hearing: start low.
 
-The version before, without ads, internet permission and Premium: [LoudBoost800-old-1.0.50.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800-old-1.0.50.apk)
+## What else is in here
+
+| Folder or file | What it is |
+|---|---|
+| `index.html`, `privacy.html`, `terms.html`, `refund.html`, `contact.html`, `img/` | The app's website |
+| `store-files/` | The files for the app stores: app bundle, APKs, icon, banners, screenshots, demo video |
+| `shop-server/` | The small program that sells Premium by UPI and card (Razorpay on Cloudflare). No passwords inside |
+| `LoudBoost800-old-1.0.50.apk` | The version before: no ads, no internet permission, no Premium |
 
 ## Older app: Volume Booster
 
