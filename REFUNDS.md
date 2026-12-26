@@ -11,7 +11,7 @@
 </blockquote>
 
 <h2 id="refund">Money back</h2>
-<p>As a policy, we will not be able to give you money back, unless the law requires it. So please test first: a video ad opens all of Premium for 3 hours.</p>
+<p>As a policy, we will not be able to give you money back, unless the law requires it. So please test first: a video ad opens all of Premium until you close the app.</p>
 <p>The law can require it, for example, if you paid but didn't get Premium, if you paid twice, or if Premium doesn't work as described, you tell us within 7 days, and we can't repair it.
 Then <a href="CONTACT.md">write to us</a> with the payment number. We answer within 2 working days, and the money is back at the latest 7 working days later. Your country's law may give you more rights; they count.</p>
 <p>Google Play can also give money back by its own rules, mostly in the first 48 hours: <a href="https://play.google.com/store/account/orderhistory">ask Google there</a>.</p>
