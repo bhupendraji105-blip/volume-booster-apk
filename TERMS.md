@@ -1,0 +1,65 @@
+<h1>Terms of use</h1>
+<p>For the Android app <b>Loud Boost 800</b>, made by the maker of Loud Boost 800 ("we"). Last changed: 26 December 2026. By using the app you accept these terms.</p>
+
+<blockquote><p><b>Loud sound can damage your hearing for good.</b> Use the lowest level that is comfortable, take breaks, and
+don't sleep with loud earbuds. Turn the boost down before you put earbuds in. If your ears ring, stop.</p></blockquote>
+<blockquote>
+<p><b>संक्षेप में</b></p>
+<ul>
+<li>तेज़ आवाज़ से सुनने की शक्ति हमेशा के लिए घट सकती है। कम से शुरू करें और बीच-बीच में रुकें।</li>
+<li>मुफ़्त वर्शन में विज्ञापन आते हैं। एक वीडियो विज्ञापन पूरा देखने पर 3 घंटे प्रीमियम खुलता है।</li>
+<li>Google Play के मासिक और सालाना प्लान रद्द करने तक अपने आप बढ़ते हैं। बाकी हर प्लान एक बार का भुगतान है।</li>
+<li>हमारे पेज या PhonePe Appstore से ख़रीदा हो तो 7 दिन के अंदर पूरे पैसे वापस माँग सकते हैं।</li>
+<li>नीचे का अंग्रेज़ी पाठ मान्य है।</li>
+</ul>
+</blockquote>
+
+<h2>1. What the app does</h2>
+<p>The app makes the sound of other apps louder with the sound effects of your phone. The percentage is the strength of
+the boost: 200% means up to 6 dB, 400% up to 12 dB and 800% up to 18 dB for quiet sounds. Sounds that are already loud grow less,
+because a limiter protects them from crackling. How loud it gets depends on your phone, your earbuds or speaker, and the recording.</p>
+<p>Some phones block sound effects, and some sounds (such as phone calls) can't be boosted by any app. The app shows
+whether your phone applied the boost. You can test this for free before you buy anything.</p>
+
+<h2>2. Your responsibility</h2>
+<p>You choose the level. High levels over a long time can wear out small speakers. Don't use the app where you need to
+hear your surroundings, such as in traffic.</p>
+
+<h2>3. Using the app</h2>
+<p>You may use the app on your own devices. You may not sell it, change it, publish it under your name, or get around its
+payment or protection, unless the law allows you to.</p>
+
+<h2>4. Free version and ads</h2>
+<p>The free version shows ads. Watching a video ad to the end opens the Premium functions for 3 hours; ads stay during that time. If no video is
+available, that offer can be missing.</p>
+
+<h2>5. Premium</h2>
+<ul>
+<li><b>From Google Play:</b> monthly and yearly plans renew by themselves until you cancel. Cancel any time in the Play Store: profile
+picture &rarr; Payments &amp; subscriptions &rarr; Subscriptions. Premium then stays until the paid time is over. "Forever" is one payment. Premium
+belongs to your Google account.</li>
+<li><b>In the version from the PhonePe Appstore or from our own page:</b> every plan is one payment by UPI, straight to the UPI ID that the app shows, and nothing
+renews by itself. After paying you send us the UPI reference number from the app. We check that the payment arrived and answer with a code that opens Premium
+on your phone, usually on the same day and at the latest after 2 working days. Until your code comes, Premium is already open for up to 2 days.</li>
+<li>30 days and 1 year count from the day we send the code. "Forever" has no end date. Keep our message and the UPI reference number: with them, one
+purchase works on up to 3 phones, for example after you change your phone.</li>
+<li>"Forever" means for as long as this app exists. If we stop the app, what you bought keeps working on the version you have.</li>
+<li>Prices are shown before you pay and include taxes where they apply. New prices don't change what you already bought.</li>
+</ul>
+<p>Refunds and cancelling: see <a href="REFUNDS.md">Refunds and delivery</a>.</p>
+
+<h2>6. No promises beyond the law</h2>
+<p>The app is offered as it is. We work to keep it running on all phones, but can't promise that it works on every phone, with every app,
+at all times. As far as the law allows, we are not liable for damage to hearing, speakers or devices, or for lost data or
+profit, and in any case for no more than you paid us in the last 12 months. Rights that the law gives you as a consumer stay untouched.</p>
+
+<h2>7. Changes and law</h2>
+<p>We may change these terms; the new version appears on our page and in the app with a new date. The law of India applies. If a rule here is not
+valid, the others stay valid.</p>
+
+<h2>8. Contact</h2>
+<p><a href="CONTACT.md">Write to us</a>.</p>
+
+---
+
+[Loud Boost 800: download and help](README.md) · [Privacy policy](PRIVACY.md) · [Refunds and delivery](REFUNDS.md) · [Contact](CONTACT.md)

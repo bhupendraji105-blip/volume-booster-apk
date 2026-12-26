@@ -1,0 +1,29 @@
+name: Second download server
+
+# Some internet providers in India block raw.githubusercontent.com at times, where the files of this page come from.
+# The files of a release come from another server, so the app and app.json are put there as well:
+#   https://github.com/<owner>/<repository>/releases/latest/download/LoudBoost800.apk
+
+on:
+  push:
+    branches: [main]
+    paths: [LoudBoost800.apk, app.json, .github/workflows/second-download.yml]
+
+permissions:
+  contents: write
+
+concurrency: second-download
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Put both files into the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view app >/dev/null 2>&1 || gh release create app --latest --title "Loud Boost 800" \
+            --notes "Always the newest version. How to install it, the privacy policy and the terms are on the [first page](https://github.com/$GITHUB_REPOSITORY#readme)."
+          gh release upload app LoudBoost800.apk app.json --clobber
