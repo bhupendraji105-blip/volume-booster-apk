@@ -4,9 +4,9 @@ Tap a name to download it. A picture opens instead: hold your finger on it and c
 
 | File | What it is | Where it is asked |
 | --- | --- | --- |
-| [LoudBoost800-2.0.21-GooglePlay.aab](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.21-GooglePlay.aab) | The app for Google Play | Play Console: Test and release, Create new release |
-| [LoudBoost800-2.0.21-PhonePe-Indus.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.21-PhonePe-Indus.apk) | The app for the PhonePe Appstore | PhonePe Appstore: New listing, Upload file |
-| [LoudBoost800-2.0.21-other-stores.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.21-other-stores.apk) | The app for other stores | Samsung Galaxy Store, Uptodown, APKPure |
+| [LoudBoost800-2.0.24-GooglePlay.aab](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.24-GooglePlay.aab) | The app for Google Play | Play Console: Test and release, Create new release |
+| [LoudBoost800-2.0.24-PhonePe-Indus.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.24-PhonePe-Indus.apk) | The app for the PhonePe Appstore | PhonePe Appstore: New listing, Upload file |
+| [LoudBoost800-2.0.24-other-stores.apk](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/LoudBoost800-2.0.24-other-stores.apk) | The app for other stores | Samsung Galaxy Store, Uptodown, APKPure |
 | [icon-512.png](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/icon-512.png) | App icon, 512 x 512 | Every store |
 | [feature-graphic.png](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/feature-graphic.png) | Banner, 1024 x 500 | Google Play, PhonePe |
 | [feature-graphic-hindi.png](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/store-files/feature-graphic-hindi.png) | Banner in Hindi | Google Play, PhonePe |

@@ -52,7 +52,7 @@ GOOD TO KNOW
 • The percentage is the strength of the boost for quiet sounds: 200% is up to 6 dB, 400% up to 12 dB, 800% up to 18 dB.
 • Some sounds can't be boosted by any app, for example phone calls. A few phones block sound effects; the app then tells you.
 • Use only one booster or equalizer app at a time.
-• Loud sound over a long time can damage your hearing and small speakers. Start low and take breaks.
+• Loud sound over a long time can damage your hearing and small speakers. Start low and take breaks. You are responsible for how you use the app.
 
 Questions or ideas? In the app: More, Contact us.
 

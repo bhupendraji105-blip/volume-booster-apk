@@ -7,6 +7,7 @@ don't sleep with loud earbuds. Turn the boost down before you put earbuds in. If
 <p><b>संक्षेप में</b></p>
 <ul>
 <li>तेज़ आवाज़ से सुनने की शक्ति हमेशा के लिए घट सकती है। कम से शुरू करें और बीच-बीच में रुकें।</li>
+<li>इस ऐप से आप जो भी करते हैं, उसके लिए आप ख़ुद ज़िम्मेदार हैं, जहाँ तक क़ानून इजाज़त देता है।</li>
 <li>मुफ़्त वर्शन में विज्ञापन आते हैं। एक वीडियो विज्ञापन पूरा देखने पर ऐप बंद करने तक प्रीमियम खुलता है, ज़्यादा से ज़्यादा 3 घंटे।</li>
 <li>Google Play के मासिक और सालाना प्लान रद्द करने तक अपने आप बढ़ते हैं। बाकी हर प्लान एक बार का भुगतान है।</li>
 <li>हमारी नीति के अनुसार हम पैसे वापस नहीं कर पाएँगे, जब तक क़ानून ऐसा न कहे। पहले मुफ़्त में आज़मा लें।</li>
@@ -24,8 +25,9 @@ whether your phone applied the boost. You can test this for free before you buy 
 <p>Names of other apps and makers, such as Instagram or JBL, belong to their owners. They didn't make this app and have nothing to do with it.</p>
 
 <h2>2. Your responsibility</h2>
-<p>You choose the level. High levels over a long time can wear out small speakers. Don't use the app where you need to
-hear your surroundings, such as in traffic.</p>
+<p><b>You are responsible for everything you do with this app, as far as the law allows.</b> You choose the level: your hearing, the people
+around you, and your phone, earbuds and speakers are in your hands. High levels over a long time can wear out small speakers. Don't use the app where you need to
+hear your surroundings, such as in traffic. Bank fees and extra taxes in your country are yours to pay.</p>
 
 <h2>3. Using the app</h2>
 <p>The app is for adults (18 or older). You may use it on your own devices. You may not sell it, change it, publish it under your name, or get around its
@@ -41,12 +43,12 @@ a phone that stops it by itself. After that, a new video opens Premium again. If
 <li><b>From Google Play:</b> monthly and yearly plans renew by themselves until you cancel. Cancel any time in the Play Store: profile
 picture &rarr; Payments &amp; subscriptions &rarr; Subscriptions. Premium then stays until the paid time is over. "Forever" is one payment. Premium
 belongs to your Google account.</li>
-<li><b>In the version from the PhonePe Appstore or from our own page:</b> every plan is one payment by UPI, straight to the UPI ID that the app shows, and nothing
-renews by itself. After paying you send us the UPI reference number from the app. We check that the payment arrived and answer with a code that opens Premium
-on your phone, usually on the same day and at the latest after 2 working days. Until your code comes, Premium is already open for up to 2 days.</li>
-<li>1 year counts from the day we send the code. "Forever" has no end date. Keep our message and the UPI reference number: with them, one
-purchase works on up to 3 phones, for example after you change your phone.</li>
-<li>UPI works with Indian bank accounts, so this version is made for India. In other countries, take the version from Google Play as soon as it is there.</li>
+<li><b>In the version from the PhonePe Appstore or from our own page:</b> you pay on the page of Dodo Payments. This company is the seller: it takes the payment,
+adds the tax of your country and sends you the invoice. Its terms for buyers are on that page and count for the payment too. Every plan is one payment, and
+nothing renews by itself. After paying you get a licence key, on that page and by e-mail. The key opens Premium in the app.</li>
+<li>1 year counts from the day you pay. "Forever" has no end date. Keep the e-mail: the key works 5 times, for example on a new phone or after a reset. It is
+only for you and your own phones.</li>
+<li>The price in India is different from the price in other countries. That page shows the final price, with tax, before you pay.</li>
 <li>"Forever" means for as long as this app exists. If we stop the app, what you bought keeps working on the version you have.</li>
 <li>Prices are shown before you pay and include taxes where they apply. New prices don't change what you already bought.</li>
 </ul>

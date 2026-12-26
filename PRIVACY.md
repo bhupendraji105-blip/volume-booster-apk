@@ -5,10 +5,10 @@
 <p><b>In short</b></p>
 <ul>
 <li>The app never records or listens. It has no access to your microphone, contacts, photos, files, messages or location.</li>
-<li>You don't need an account. If you pay by UPI, we see your name, as with every UPI payment.</li>
+<li>You don't need an account. We don't know who you are, unless you buy Premium outside Google Play: then we see the name and e-mail address that you type there.</li>
 <li>Your settings stay on your phone.</li>
 <li>The free version shows ads from Google AdMob. Google and its partners receive some data for that.</li>
-<li>Payments are handled by Google Play or your own UPI app. We never see your card number, UPI PIN or bank login.</li>
+<li>Payments are handled by Google Play or Dodo Payments. We never see your card number, UPI PIN or bank login.</li>
 <li>If you buy Premium, the ad code doesn't run at all.</li>
 </ul>
 </blockquote>
@@ -18,7 +18,7 @@
 <li>ऐप कुछ रिकॉर्ड नहीं करता और कुछ नहीं सुनता। माइक्रोफ़ोन, कॉन्टैक्ट, फ़ोटो, मैसेज या लोकेशन की अनुमति नहीं है।</li>
 <li>कोई अकाउंट नहीं चाहिए। आपकी सेटिंग आपके फ़ोन में ही रहती हैं।</li>
 <li>मुफ़्त वर्शन में Google AdMob के विज्ञापन आते हैं; इसके लिए Google को कुछ जानकारी मिलती है।</li>
-<li>भुगतान Google Play से या आपके अपने UPI ऐप से होता है। हमें कार्ड नंबर या UPI पिन कभी नहीं दिखता।</li>
+<li>भुगतान Google Play या Dodo Payments से होता है। हमें कार्ड नंबर या UPI पिन कभी नहीं दिखता।</li>
 </ul>
 </blockquote>
 
@@ -53,18 +53,19 @@ Google's ad partners: <a href="https://support.google.com/admob/answer/9012903">
 <p><b>Version from Google Play:</b> Google handles the payment. In our Google account we see the order number, what
 was bought, the price, the date and the country, but not your payment details. See
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-<p><b>Version from the PhonePe Appstore (before: Indus Appstore) or from our own page:</b> you pay in your own UPI app, straight
-to our UPI ID. Our bank and UPI app then show us what every UPI payment shows: your name, your UPI ID, the amount, the time and the UPI reference number.</p>
-<p>To get your Premium code, you send us a message by WhatsApp or e-mail. The app writes it for you and you see it before
-you send it. It has the plan, the UPI reference number and a one-way code made from an ID that Android gives
-this app only. That code can't be turned back into the ID or used to find you; it makes sure that your Premium code works on your phone.
-We also see the phone number or e-mail address you write from. We use all of this only to check the payment, to make your code,
-and for help, refunds and tax. WhatsApp and the mail services carry the messages under their own privacy rules.</p>
+<p><b>Version from the PhonePe Appstore (before: Indus Appstore) or from our own page:</b> you pay on a page of <b>Dodo Payments</b>, the seller. What you type
+there, such as name, e-mail address, country and card or UPI details, goes to this company. It needs that for the payment, the tax and the invoice; see
+<a href="https://dodopayments.com/legal/privacy-policy">Dodo Payments' privacy policy</a>. In our account there we see your name, e-mail address and country, what was
+bought, the price, the date and the payment number, but not your card or bank details. We use them only for help, refunds and tax.</p>
+<p>After paying you come to a page of our website that leads back into the app. Your licence key and e-mail address are in the address of that page. It only shows the key
+to you and saves nothing.</p>
+<p>To open Premium, the app sends your licence key and the model name of your phone (for example "SM-A156E") to Dodo Payments. Every few days it asks there
+whether the key is still good. The company also sees your IP address then, as with every page on the internet.</p>
 <p>The versions that don't come from Google Play also read a small file with the current prices, contact details and ad settings from our page on
 GitHub, a few times a day at most. The app sends nothing about you there; GitHub sees your IP address, as with every page on the internet.</p>
 
 <h2>4. When you write to us</h2>
-<p>We use your message, and the address or number you write from, only to answer you, and delete them within 12 months. Messages about a payment are kept as long as the payment record (see 7).</p>
+<p>We use your message, and the address you write from, only to answer you, and delete them within 12 months. Messages about a payment are kept as long as the payment record (see 7).</p>
 
 <h2>5. Our web pages</h2>
 <p>No cookies, no tracking, no visitor counting by us. The pages and the app file are hosted by GitHub, which records IP addresses for security:
@@ -115,8 +116,8 @@ without money. You can say no in the app, More &rarr; Ad privacy choices, or by 
 Google Play asks Google Play whether you are 18 or older. The app doesn't save the answer, doesn't use it for ads and sends it to nobody.</p>
 
 <h2>10. Security, and other countries</h2>
-<p>All connections of the app are encrypted (HTTPS). The proof of purchase is signed and can't be used on another phone.
-Google, WhatsApp and GitHub may handle data in other countries, under their own safeguards. We never sell personal data for money.</p>
+<p>All connections of the app are encrypted (HTTPS), and the proof that you bought Premium is stored encrypted on your phone.
+Google, Dodo Payments and GitHub may handle data in other countries, under their own safeguards. We never sell personal data for money.</p>
 
 <h2>11. Changes and contact</h2>
 <p>If this policy changes, the new version appears on our page and in the app with a new date. Questions: <a href="CONTACT.md">write to us</a>.</p>

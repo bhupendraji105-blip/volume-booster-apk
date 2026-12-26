@@ -13,16 +13,16 @@
 <h2 id="refund">Money back</h2>
 <p>As a policy, we will not be able to give you money back, unless the law requires it. So please test first: a video ad opens all of Premium until you close the app.</p>
 <p>The law can require it, for example, if you paid but didn't get Premium, if you paid twice, or if Premium doesn't work as described, you tell us within 7 days, and we can't repair it.
-Then <a href="CONTACT.md">write to us</a> with the payment number. We answer within 2 working days, and the money is back at the latest 7 working days later. Your country's law may give you more rights; they count.</p>
+Then <a href="CONTACT.md">write to us</a> with the payment number. We answer within 2 working days and send the money back within 7 working days after that; your bank can need up to 15 working days more. Your country's law may give you more rights; they count.</p>
 <p>Google Play can also give money back by its own rules, mostly in the first 48 hours: <a href="https://play.google.com/store/account/orderhistory">ask Google there</a>.</p>
 
 <h2 id="delivery">Delivery</h2>
 <p>Premium is a digital product. Nothing is shipped.</p>
 <ul>
 <li><b>Google Play version:</b> Premium opens within a few seconds after the payment; in rare cases, when the bank is slow, within a few hours.</li>
-<li><b>PhonePe Appstore version and the version from our own page:</b> Premium opens for up to 2 days as soon as you send us the
-UPI reference number from the app. Your code for the whole plan comes as our answer, usually on the same day and at the latest after 2 working days. No code after that?
-<a href="CONTACT.md">Write to us</a>, and you get the code or your money back.</li>
+<li><b>PhonePe Appstore version and the version from our own page:</b> after paying, tap “Open Premium in the app”, and Premium opens. Your licence key also
+comes by e-mail: if Premium isn't open, tap Restore purchase on the Premium page and paste the key. No e-mail, not even in the spam folder?
+<a href="CONTACT.md">Write to us</a>, and you get the key or your money back.</li>
 </ul>
 
 <h2 id="cancel">Cancelling</h2>
