@@ -25,21 +25,24 @@ const PLANS = {
 };
 /** One payment opens Premium on this many phones (new phone, reset, family). */
 const PHONES = 3;
+/** Milliseconds for one answer of Razorpay. The app waits 20 seconds, and a licence can take three questions. */
+const PATIENCE = 6_000;
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const what = `${request.method} ${url.pathname}`;
     try {
-      if (what === "GET /") return await home(env);
       if (what === "GET /prices") return json({ plans: plans(env) });
       if (what === "GET /paid") return paid(url);
+      await notTooFast(request, env); // everything below asks Razorpay
+      if (what === "GET /") return await home(env);
       if (what === "POST /buy") return await buy(await body(request), url.origin, env);
       if (what === "POST /licence") return await licence(await body(request), env);
       return json({ error: "not found" }, 404);
     } catch (e) {
       if (e instanceof Problem) return json({ error: e.message }, e.status);
-      console.error(e);
+      log({ what, error: String(e?.stack || e) });
       return json({ error: "something went wrong" }, 500);
     }
   },
@@ -50,6 +53,19 @@ class Problem extends Error {
     super(message);
     this.status = status;
   }
+}
+
+/** One line with named fields: Cloudflare can search and count them. Nothing about people. */
+const log = (fields) => console.error(JSON.stringify(fields));
+
+/**
+ * Against robots: only so many questions a minute from one address (wrangler.jsonc). Many phones of one mobile
+ * network share an address, so it is far more than one buyer needs. 503 and not 429: then the app tries again.
+ */
+async function notTooFast(request, env) {
+  const key = request.headers.get("CF-Connecting-IP") || "";
+  const counted = await env.LIMIT?.limit({ key }).catch(() => null); // no counter: nobody is stopped
+  if (counted?.success === false) throw new Problem(503, "too many requests, try again in a minute");
 }
 
 // --- selling ------------------------------------------------------------------------------------
@@ -65,23 +81,40 @@ function plans(env) {
     .map((id) => ({ id, price: "₹" + price(env, id) }));
 }
 
+/**
+ * Nobody pays twice by mistake: there is one payment page per phone, plan and day, because Razorpay takes a
+ * reference only once. Tapping twice, or buying again after a payment the app didn't hear of, leads back to it.
+ */
 async function buy({ plan, device }, origin, env) {
   if (!PLANS[plan] || price(env, plan) <= 0) throw new Problem(400, "no such plan");
   checkDevice(device);
-  const link = await razorpay(env, "POST", "/payment_links", {
+  const make = (reference_id) => razorpay(env, "POST", "/payment_links", {
     amount: Math.round(price(env, plan) * 100),
     currency: "INR",
     accept_partial: false,
     description: `${APP} Premium, ${PLANS[plan].name}`,
-    reference_id: crypto.randomUUID().replaceAll("-", ""),
+    reference_id, // at most 40 characters
     expire_by: Math.floor(Date.now() / 1000) + 24 * 60 * 60,
     reminder_enable: false,
     notes: { app: APP, plan, device },
     callback_url: `${origin}/paid`,
     callback_method: "get",
   });
+  const today = `${device}-${plan[0]}${Math.floor(Date.now() / 86_400_000)}`;
+  let link;
+  try {
+    link = await make(today);
+  } catch (e) {
+    link = (await razorpay(env, "GET", `/payment_links?reference_id=${today}`)).payment_links?.[0];
+    if (!link) throw e;
+    const id = paidBy(link), back = id && (await razorpay(env, "GET", `/payments/${id}`)).amount_refunded > 0;
+    if (back || !["created", "paid"].includes(link.status)) link = await make(crypto.randomUUID()); // given back or cancelled
+  }
   return json({ order: link.id, url: link.short_url });
 }
+
+/** The number of the payment that paid this link. */
+const paidBy = (link) => [link.payments].flat().find((p) => p?.payment_id)?.payment_id;
 
 // --- after paying -------------------------------------------------------------------------------
 
@@ -96,7 +129,7 @@ async function licence({ order, device }, env) {
   if (!link || notes.app !== APP || !PLANS[notes.plan]) throw new Problem(404, "unknown payment");
   if (link.status !== "paid") return json({ status: link.status });
 
-  const id = order.startsWith("pay_") ? order : [link.payments].flat().find((p) => p?.payment_id)?.payment_id;
+  const id = order.startsWith("pay_") ? order : paidBy(link);
   if (!id) return json({ status: "waiting" });
   const payment = await razorpay(env, "GET", `/payments/${id}`);
   if (payment.status === "refunded" || payment.amount_refunded > 0) throw new Problem(403, "refunded");
@@ -147,18 +180,26 @@ const url64 = (bytes) => btoa(String.fromCharCode(...bytes)).replaceAll("+", "-"
 
 async function razorpay(env, method, path, data) {
   if (!env.RAZORPAY_KEY_ID || !env.RAZORPAY_KEY_SECRET) throw new Problem(503, "the shop isn't set up yet");
-  const r = await fetch(RAZORPAY + path, {
-    method,
-    headers: {
-      Authorization: "Basic " + btoa(`${env.RAZORPAY_KEY_ID}:${env.RAZORPAY_KEY_SECRET}`),
-      ...(data && { "Content-Type": "application/json" }),
-    },
-    body: data && JSON.stringify(data),
-  });
-  const answer = await r.json().catch(() => ({}));
-  if (r.ok) return answer;
-  console.error("Razorpay", method, path, r.status, answer?.error?.description);
-  if (r.status === 400 || r.status === 404) throw new Problem(404, "unknown payment");
+  let status = 0, why;
+  try {
+    const r = await fetch(RAZORPAY + path, {
+      method,
+      headers: {
+        Authorization: "Basic " + btoa(`${env.RAZORPAY_KEY_ID}:${env.RAZORPAY_KEY_SECRET}`),
+        ...(data && { "Content-Type": "application/json" }),
+      },
+      body: data && JSON.stringify(data),
+      signal: AbortSignal.timeout(PATIENCE),
+    });
+    status = r.status;
+    const answer = await r.json();
+    if (r.ok) return answer;
+    why = answer?.error?.description;
+  } catch (e) {
+    why = String(e); // no answer in time, or not JSON
+  }
+  log({ razorpay: status, method, path: path.split("?")[0], why }); // behind the ? can be a phone's code
+  if (status === 400 || status === 404) throw new Problem(404, "unknown payment");
   throw new Problem(502, "Razorpay didn't answer");
 }
 

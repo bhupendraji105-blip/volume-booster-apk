@@ -19,7 +19,7 @@ What happens when you tap the link:
 **You have an older Loud Boost 800 (1.0.x)? Uninstall it first.** The new app has its own signature and installs
 next to the old one, and two boosters disturb each other.
 
-<img src="img/boost.png" width="270" alt="The dial of Loud Boost 800 at 400 percent, with the message: Boost is on. Your phone confirmed it.">
+<img src="img/boost.webp" width="270" alt="The dial of Loud Boost 800 at 400 percent, with the message: Boost is on. Your phone confirmed it.">
 
 Measured, not promised, on Android 10, 14, 16 and 17: a quiet sound gets louder by 5.5 dB at 200%, 11.1 dB at 400%, 14.5 dB at 600% and 16.9 dB at 800%.
 Every 6 dB doubles the strength of the sound. Loud sound over a long time damages hearing: start low.

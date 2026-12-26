@@ -9,6 +9,8 @@
     "PRICE_YEARLY": "299",
     "PRICE_LIFETIME": "499"
   },
+  // Against robots: 60 questions a minute from one address. Counted, not kept. The shop also works without this block.
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "800", "simple": { "limit": 60, "period": 60 } }],
   // Problems are logged, visits are not: they would hold people's IP addresses, and the privacy policy
   // says that we don't keep those.
   "observability": { "logs": { "enabled": true, "invocation_logs": false } }
