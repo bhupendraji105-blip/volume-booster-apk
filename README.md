@@ -7,7 +7,7 @@ Android 7 or newer, English and Hindi. Free with ads; Premium has none.
 
 Doesn't start? Some internet providers block one of GitHub's servers. Take the [second download](https://github.com/bhupendraji105-blip/volume-booster-apk/raw/main/LoudBoost800.apk).
 
-Version 2.0.12, 2.7 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
+Version 2.0.17, 2.7 MB. [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) · [Refunds](REFUNDS.md) · [Contact](CONTACT.md)
 
 What happens when you tap the link:
 
@@ -27,9 +27,9 @@ Every 6 dB doubles the strength of the sound. Loud sound over a long time damage
 ## Free and Premium
 
 Free: boost up to 400%, full bass, equalizer, six ready-made sounds, notification, widget, sleep timer; with ads.
-Premium: boost up to 800%, all 24 sounds and your own, 3D surround, own settings for each device, six colours, no ads.
-Prices: forever ₹499, 1 year ₹299, 30 days ₹49. One payment by UPI in the app, nothing renews by itself, money back within 7 days.
-**Buying opens in a few days**, inside the app. You can try all of it first: one video ad opens Premium for 3 hours.
+Premium: **pay once, no ads**. Also boost up to 800%, all 24 sounds and your own, 3D surround, own settings for each device, six colours.
+Prices: forever ₹499, 1 year ₹299. One payment by UPI in the app, nothing renews by itself.
+**Buying opens in a few days**, inside the app. You can try all of it first: one video ad opens Premium for 3 hours. As a policy, we will not be able to [give you money back](REFUNDS.md), unless the law requires it.
 
 ## What else is in here
 
@@ -37,6 +37,6 @@ Prices: forever ₹499, 1 year ₹299, 30 days ₹49. One payment by UPI in the 
 |---|---|
 | `PRIVACY.md`, `TERMS.md`, `REFUNDS.md`, `CONTACT.md` | The rules of the app, to read here on GitHub |
 | `index.html`, `privacy.html`, `terms.html`, `refund.html`, `contact.html`, `img/` | The same as a website |
-| `app.json` | Current prices, payment details and ad codes. The app reads this file by itself |
+| `app.json` | Current prices, payment details and ad codes. The app reads this file by itself, and takes it only with the owner's signature |
 | `store-files/` | The files for the app stores: app bundle, APKs, icon, banners, screenshots, demo video |
 | `shop-server/` | The small program for automatic payments (Razorpay on Cloudflare). No passwords inside |

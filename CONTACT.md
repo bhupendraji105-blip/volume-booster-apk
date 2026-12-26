@@ -1,5 +1,5 @@
 <h1>Contact</h1>
-<p>Questions, problems, refunds, privacy: we read every message.</p>
+<p>Questions, problems, payments, privacy: we read every message.</p>
 <h3>Write to us</h3><p><a href="https://github.com/bhupendraji105-blip/volume-booster-apk/issues/new">Write a message</a></p><p>Opens a form on GitHub (free account needed). Everyone can read messages there, so leave out phone numbers and payment numbers; we then tell you a private way.</p>
 <h2>It helps us if you write</h2>
 <ul>

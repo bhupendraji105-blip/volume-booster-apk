@@ -9,7 +9,7 @@ don't sleep with loud earbuds. Turn the boost down before you put earbuds in. If
 <li>तेज़ आवाज़ से सुनने की शक्ति हमेशा के लिए घट सकती है। कम से शुरू करें और बीच-बीच में रुकें।</li>
 <li>मुफ़्त वर्शन में विज्ञापन आते हैं। एक वीडियो विज्ञापन पूरा देखने पर 3 घंटे प्रीमियम खुलता है।</li>
 <li>Google Play के मासिक और सालाना प्लान रद्द करने तक अपने आप बढ़ते हैं। बाकी हर प्लान एक बार का भुगतान है।</li>
-<li>हमारे पेज या PhonePe Appstore से ख़रीदा हो तो 7 दिन के अंदर पूरे पैसे वापस माँग सकते हैं।</li>
+<li>हमारी नीति के अनुसार हम पैसे वापस नहीं कर पाएँगे, जब तक क़ानून ऐसा न कहे। पहले मुफ़्त में आज़मा लें।</li>
 <li>ऐप 18 साल या उससे बड़े लोगों के लिए है। ये नियम हर देश में एक जैसे हैं, और आपके देश का क़ानून ग्राहक को जो अधिकार देता है, वे बने रहते हैं।</li>
 <li>नीचे का अंग्रेज़ी पाठ मान्य है।</li>
 </ul>
@@ -43,13 +43,13 @@ belongs to your Google account.</li>
 <li><b>In the version from the PhonePe Appstore or from our own page:</b> every plan is one payment by UPI, straight to the UPI ID that the app shows, and nothing
 renews by itself. After paying you send us the UPI reference number from the app. We check that the payment arrived and answer with a code that opens Premium
 on your phone, usually on the same day and at the latest after 2 working days. Until your code comes, Premium is already open for up to 2 days.</li>
-<li>30 days and 1 year count from the day we send the code. "Forever" has no end date. Keep our message and the UPI reference number: with them, one
+<li>1 year counts from the day we send the code. "Forever" has no end date. Keep our message and the UPI reference number: with them, one
 purchase works on up to 3 phones, for example after you change your phone.</li>
 <li>UPI works with Indian bank accounts, so this version is made for India. In other countries, take the version from Google Play as soon as it is there.</li>
 <li>"Forever" means for as long as this app exists. If we stop the app, what you bought keeps working on the version you have.</li>
 <li>Prices are shown before you pay and include taxes where they apply. New prices don't change what you already bought.</li>
 </ul>
-<p>Refunds and cancelling: see <a href="REFUNDS.md">Refunds and delivery</a>.</p>
+<p>As a policy, we will not be able to give you money back, unless the law requires it. You can test everything for free first. More, and how to cancel: <a href="REFUNDS.md">Refunds and delivery</a>.</p>
 
 <h2>6. No promises beyond the law</h2>
 <p>The app is offered as it is. We work to keep it running on all phones, but can't promise that it works on every phone, with every app,
